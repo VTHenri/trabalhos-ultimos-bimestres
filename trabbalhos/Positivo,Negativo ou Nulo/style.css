@@ -1,0 +1,78 @@
+
+body {
+  background-color: #0b0b0b; 
+  color: #e5d68a; 
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h2 {
+  font-size: 2em;
+  color: #a6ff00;
+  text-shadow: 0 0 8px #145a32;
+  margin-bottom: 25px;
+}
+
+label {
+  font-size: 1.1em;
+  color: #e5d68a; 
+  font-weight: bold;
+}
+
+input[type="number"] {
+  background-color: #1a1a1a; 
+  border: 2px solid #a6ff00; 
+  border-radius: 6px;
+  padding: 8px;
+  margin-left: 10px;
+  color: #e5d68a; 
+  width: 160px;
+  font-size: 1em;
+  text-align: center;
+  transition: 0.3s;
+}
+
+input[type="number"]:focus {
+  outline: none;
+  border-color: #e5d68a; 
+  background-color: #0f3d26; }
+
+button {
+  background-color: #a6ff00; 
+  color: #0b0b0b; 
+  border: none;
+  border-radius: 6px;
+  padding: 10px 22px;
+  margin-top: 20px;
+  cursor: pointer;
+  font-size: 1em;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #c9b037; 
+  color: #0b0b0b;
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.97);
+  background-color: #0f3d26; 
+  color: #e5d68a;
+}
+
+p#resultado {
+  margin-top: 25px;
+  font-size: 1.3em;
+  font-weight: bold;
+  color: #a6ff00; 
+}
